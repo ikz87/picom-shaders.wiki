@@ -26,7 +26,7 @@ Reduces oppacity of darker pixels, not sure what I was trying to achieve with th
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227435407-3830bb26-c520-4eae-83b3-ec42fd47744b.png" width=100%></img> |
 
-### **Old CRT** 
+### **old CRT** 
 Tries to replicate the look of an old CRT TV. This one specially has quite a lot of configuration options at the start of it, make sure to check them out :).
 | shader OFF | shader ON |
 | :-:  | :-:  |
@@ -57,13 +57,18 @@ Applies chroma key using a specified color. Didn't really research on actual col
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227440480-d23f72f1-9f02-4201-9dfe-23f08c050e37.png" width=100%></img> |
 
 ## 3D Camera
-You can change how the camera moves around the object in all of these shaders.
+You can change how the camera moves around the object in all of these shaders. There are some presets for camera movements you can use.
 
 ### **plane** 
-Shows the window as a plane in 3D space.
 
 | shader OFF | shader ON |
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227445362-1acdd906-a42c-4155-8a4a-dcbff5da65c0.gif" width=100%></img> |
 
+### **cross** 
+
+| shader OFF | shader ON |
+| :-:  | :-:  |
+| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227587546-6a99d253-96d0-4cf0-be4d-eff11bc80196.gif"></img> |
+ 
 # WIP
