@@ -4,12 +4,13 @@ Here you will find examples of how each shader of the repo looks. For each shade
 
 <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=50%></img>
 
-The shaders or organized into three categories:
+The shaders are organized into three categories:
 - **Artistic:** these are shaders that change how your windows look to fit some artistic style, purely for aesthetic purposes.
 - **Practical:** shaders that fit a more practical role, might help you achieve something that could benefit you in some way or another.
 - **3DCamera:** in these shaders a 3D camera is emulated, with the window being projected on the surface of a 3D object described in the shader.
 
 ## Artistic 
+These shaders don't like iamge compression at all, be sure to "right click > view image in new tab" if you want to see how the shaders actually look.
 
 ### **dither**
 Reduces the amount of colors then applies [dither](https://en.wikipedia.org/wiki/Dither#:~:text=Dithering%20is%20used%20in%20computer,from%20within%20the%20available%20palette.) to the image to emulate more color depth. It makes your windows look kinda like old computer programs.
