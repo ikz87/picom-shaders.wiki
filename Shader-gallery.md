@@ -20,7 +20,7 @@ Reduces the amount of colors then applies [dither](https://en.wikipedia.org/wiki
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227434828-d2137397-651c-4a9a-8574-adcbffa4a1d8.png" width=100%></img> |
 
 ### **brightness based transparency** 
-Reduces oppacity of less bright pixels, not sure what I was trying to achieve with this one but it can look cool on certain scenarios.
+Reduces oppacity of darker pixels, not sure what I was trying to achieve with this one but it can look cool on certain scenarios.
 
 | shader OFF | shader ON |
 | :-:  | :-:  |
