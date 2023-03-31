@@ -1,13 +1,13 @@
 You can run any of these shaders in one of two ways.
 
-## 1. From the command line
+## From the command line
 By running:
 ```
 picom --no-use-damage --window-shader-fg <path_to_shader>
 ```
 The shader in `path_to_shader` will apply to all windows. Use this to quickly test out shaders and see how they look like
 
-## 2. From picom's config file
+## From picom's config file
 In your config file, you can enable shaders for all windows (like when using the command line) by searching for the following setting:
 ```
 # GLX backend: Use specified GLSL fragment shader for rendering window contents.    
