@@ -1,0 +1,10 @@
+- [Home](https://github.com/ikz87/picom-shaders/wiki)
+- [How to use](https://github.com/ikz87/picom-shaders/wiki/How-to-use) 
+    - [From the command line](https://github.com/ikz87/picom-shaders/wiki/How-to-use#from-the-command-line)
+    - [From picom's config file](https://github.com/ikz87/picom-shaders/wiki/How-to-use#from-picoms-config-file)
+    - [Things to consider](https://github.com/ikz87/picom-shaders/wiki/How-to-use#things-to-consider)
+- [Shader gallery](https://github.com/ikz87/picom-shaders/wiki/Shader-gallery)
+    - [Artistic](https://github.com/ikz87/picom-shaders/wiki/Shader-gallery#artistic)
+    - [Practical](https://github.com/ikz87/picom-shaders/wiki/Shader-gallery#practical)
+    - [3D Camera](https://github.com/ikz87/picom-shaders/wiki/Shader-gallery#3d-camera)
+
