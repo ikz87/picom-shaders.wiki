@@ -38,14 +38,14 @@ Tries to replicate the look of an old CRT TV. This one specially has quite a lot
 ## Practical
 
 ### **brightness change** 
-Changes the brightness of every pixel to a certain value between 0 and 1.
+Changes the brightness of every pixel proportionally.
 
 | shader OFF | shader ON |
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227438176-fb1b6ed9-edb6-4d23-a5c2-9e60a6215ccc.png" width=100%></img> |
 
 ### **gamma change** 
-Works like the shader above, but for [gamma](https://pyimagesearch.com/2015/10/05/opencv-gamma-correction/#:~:text=There%20are%20two%20(easy)%20ways,range%20%5B0%2C%20255%5D.). Use values higher than zero with 1 meaning normal gamma.
+Works like the shader above, but for [gamma](https://pyimagesearch.com/2015/10/05/opencv-gamma-correction/#:~:text=There%20are%20two%20(easy)%20ways,range%20%5B0%2C%20255%5D.).
 
 | shader OFF | shader ON |
 | :-:  | :-:  |
