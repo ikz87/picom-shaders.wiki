@@ -18,7 +18,7 @@ window-shader-fg = "default";
 ```
 And changing default for the absolute path of the shader you want to use.
 
-But the best way to implement shaders is by setting for specific windows. Append the following to your config file:
+But the best way to implement shaders is by setting them for specific windows. Append the following to your config file:
 ```
 window-shader-fg-rule = [
   "<absolute_path_to_shader>:class_g = '<window_class>'",
