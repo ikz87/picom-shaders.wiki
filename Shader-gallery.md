@@ -34,6 +34,12 @@ Tries to replicate the look of an old CRT TV. This one specially has quite a lot
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227437429-1a3a2754-dba5-41f7-a431-c225ec8323db.png" width=100%></img> |
 
+### **chromatic aberration** 
+Simulates [color aberration](https://en.wikipedia.org/wiki/Chromatic_aberration)
+| shader OFF | shader ON |
+| :-:  | :-:  |
+| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/230251593-3a661586-b3d3-4008-8625-dd395ef5e006.png" width=100%></img> |
+
 
 ## Practical
 
