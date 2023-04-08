@@ -30,4 +30,4 @@ Add as many rules as you want.
 ## Things to consider
 The shaders only update when the *window's content* updates, meaning that any shaders that rely on constantly updating values (like the ones from the 3DCamera section) should be run on windows that update constantly (like a video player) to actually look good. This limitation can kinda be circumvented by having a different window update its contents in the same workspace as the window we are applying the shader to, but for that you need to have use of damage disabled (notice how we use `--no-use-damage` in the first section of this page).
 
-For picom forks that implement animations (like [pijulius](https://github.com/pijulius/picom) or [FT-Labs](https://github.com/FT-Labs/picom) I've noticed that shaders aren't applied while animations are taking place.
+For picom forks that implement animations (like [pijulius](https://github.com/pijulius/picom) or [FT-Labs](https://github.com/FT-Labs/picom)) I've noticed that shaders aren't applied while animations are taking place.
