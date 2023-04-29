@@ -105,4 +105,4 @@ You can change how the camera moves around the object in all of these shaders. T
 ### **sphere**
 | shader OFF | shader ON |
 | :-:  | :-:  |
-| <img src="https://user-images.githubusercontent.com/98569017/235291486-b71857a8-826e-44ca-9564-ba940cdaec42.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/228738381-5b26f98b-ccd7-4377-973f-4d1c4abc5232.gif"></img> |
+| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/228738381-5b26f98b-ccd7-4377-973f-4d1c4abc5232.gif"></img> |
