@@ -4,6 +4,8 @@ Here you will find examples of how each shader of the repo looks. For each shade
 
 <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=50%></img>
 
+*There will be some exceptions with some shaders that are better exemplified with other images*
+
 The shaders are organized into three categories:
 - **Artistic:** these are shaders that change how your windows look to fit some artistic style, purely for aesthetic purposes.
 - **Practical:** shaders that fit a more practical role and might be useful in some way or another.
@@ -21,13 +23,6 @@ Reduces the amount of colors and applies [dither](https://en.wikipedia.org/wiki/
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227434828-d2137397-651c-4a9a-8574-adcbffa4a1d8.png" width=100%></img> |
 
-### **brightness based transparency** 
-Reduces opacity of darker pixels. Not sure what I was trying to achieve with this one but it can look cool on certain scenarios.
-
-| shader OFF | shader ON |
-| :-:  | :-:  |
-| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227435407-3830bb26-c520-4eae-83b3-ec42fd47744b.png" width=100%></img> |
-
 ### **old CRT** 
 Tries to replicate the look of an old CRT TV. This one specially has quite a lot of configuration options at the start of it, make sure to check them out :).
 | shader OFF | shader ON |
@@ -39,6 +34,30 @@ Simulates [color aberration](https://en.wikipedia.org/wiki/Chromatic_aberration)
 | shader OFF | shader ON |
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/230251593-3a661586-b3d3-4008-8625-dd395ef5e006.png" width=100%></img> |
+
+### **bloom**
+Applies [bloom](https://en.wikipedia.org/wiki/Bloom_(shader_effect)). Works best for windows with bright pixels over dark ones, like a terminal.
+| shader OFF | shader ON |
+| :-:  | :-:  |
+| <img src="https://user-images.githubusercontent.com/98569017/235290093-7efe1f53-2c70-48ca-b9cd-b5b8788c972c.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/235290064-427040ef-1462-4cbd-b7bd-b9b9fcb85e94.png" width=100%></img> |
+
+### **color based transparency**
+Removes opacity from colors depending on how far they are from a "median color", creating a transparency gradient. Could be used for chroma keying.
+| shader OFF | shader ON |
+| :-:  | :-:  |
+| <img src="https://user-images.githubusercontent.com/98569017/235291555-096d3ffa-f8b5-48d8-9463-692af4321c45.png" width=200%></img> | <img src="https://user-images.githubusercontent.com/98569017/235291499-74989893-e5dc-4ddd-92e9-41c7e8bc7289.png" width=200%></img> |
+
+### **value based transparency**
+Like the shader above, but is based on a single value per pixel (like hue or brightness). Check the `window_shader` function to see what properties are available.
+| shader OFF | shader ON |
+| :-:  | :-:  |
+| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/235291793-3db42871-b8f5-4880-97e0-1eff44d4b422.png" width=100%></img> |
+
+### **window borders**
+Applies window borders through a shader. Supports rounded borders and adds color shifting
+| shader OFF | shader ON |
+| :-:  | :-:  |
+| <img src="https://user-images.githubusercontent.com/98569017/235292497-1f769f16-b7bf-4e7d-8e35-2dfaa7b748e0.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/235292563-81dbd022-c4f6-4051-9d73-fd4074a2555a.gif" width=100%></img> |
 
 
 ## Practical
@@ -56,13 +75,6 @@ Works like the shader above, but for [gamma](https://pyimagesearch.com/2015/10/0
 | shader OFF | shader ON |
 | :-:  | :-:  |
 | <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227439476-f353323c-0ad4-45f4-9391-3406343dcd46.png" width=100%></img> |
-
-### **chroma key** 
-Applies chroma key using a specified color. Didn't really research on actual color matching algorithms so this might not work that well. The color used for the example is `#783535` with similarity `0.1`.
-
-| shader OFF | shader ON |
-| :-:  | :-:  |
-| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/227440480-d23f72f1-9f02-4201-9dfe-23f08c050e37.png" width=100%></img> |
 
 ## 3D Camera
 You can change how the camera moves around the object in all of these shaders. There are some presets for camera movements you can use.
@@ -93,5 +105,4 @@ You can change how the camera moves around the object in all of these shaders. T
 ### **sphere**
 | shader OFF | shader ON |
 | :-:  | :-:  |
-| <img src="https://user-images.githubusercontent.com/98569017/227434077-93c90fa5-a84f-4656-a16e-6a35b6e211f1.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/228738381-5b26f98b-ccd7-4377-973f-4d1c4abc5232.gif"></img> |
- 
+| <img src="]https://user-images.githubusercontent.com/98569017/235291486-b71857a8-826e-44ca-9564-ba940cdaec42.png" width=100%></img> | <img src="https://user-images.githubusercontent.com/98569017/228738381-5b26f98b-ccd7-4377-973f-4d1c4abc5232.gif"></img> |
